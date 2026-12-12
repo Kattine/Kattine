@@ -10,7 +10,7 @@ Duke University · M.Eng. in Artificial Intelligence ’26
 
 Exploring the intersection of life, intelligence, and technology.
 
-### [Explore my personal website ↗](https://keming-website.vercel.app/)
+### [Explore my personal website ↗](https://www.kemingzhou.com/)
 
 Research, engineering, interactive AI applications, and ongoing explorations across disciplines.
 
