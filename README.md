@@ -1,16 +1,32 @@
 ## Hi there 👋
 
-<!--
-**Kattine/Kattine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# About Me
 
-Here are some ideas to get you started:
+### Life. Intelligence. Possibility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AI Engineer · Researcher · Product Explorer
+
+Duke University · M.Eng. in Artificial Intelligence ’26
+
+Exploring the intersection of life, intelligence, and technology.
+
+### [Explore my personal website ↗](https://keming-website.vercel.app/)
+
+Research, engineering, interactive AI applications, and ongoing explorations across disciplines.
+
+### Areas of interest
+
+- Healthcare & Life Sciences
+- Applied AI & Intelligent Systems
+- Cognitive Intelligence & Education
+- AI Product Engineering
+- Testing, Reliability & Responsible AI
+- Embodied Intelligence — currently exploring
+
+### Interactive Playground
+
+[Try Dialectica ↗](https://huggingface.co/spaces/zkmine/dialectica) — The art of asking better questions.
+
+---
+
+Not just better answers. Better questions.
